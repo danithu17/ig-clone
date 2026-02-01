@@ -1,0 +1,27 @@
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  margin-left: 245px;
+  min-height: 100vh;
+}
+
+.full-content {
+  flex: 1;
+}
+
+@media (max-width: 1263px) {
+  .main-content {
+    margin-left: 72px;
+  }
+}
+
+@media (max-width: 767px) {
+  .main-content {
+    margin-left: 0;
+    margin-bottom: 50px;
+  }
+}
